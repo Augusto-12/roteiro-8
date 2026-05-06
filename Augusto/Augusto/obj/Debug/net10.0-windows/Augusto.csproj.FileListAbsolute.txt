@@ -1,0 +1,17 @@
+C:\Users\alunolab\source\repos\Augusto\Augusto\bin\Debug\net10.0-windows\Augusto.exe
+C:\Users\alunolab\source\repos\Augusto\Augusto\bin\Debug\net10.0-windows\Augusto.deps.json
+C:\Users\alunolab\source\repos\Augusto\Augusto\bin\Debug\net10.0-windows\Augusto.runtimeconfig.json
+C:\Users\alunolab\source\repos\Augusto\Augusto\bin\Debug\net10.0-windows\Augusto.dll
+C:\Users\alunolab\source\repos\Augusto\Augusto\bin\Debug\net10.0-windows\Augusto.pdb
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\Augusto.Form1.resources
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\Augusto.Properties.Resources.resources
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\Augusto.csproj.GenerateResource.cache
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\Augusto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\Augusto.AssemblyInfoInputs.cache
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\Augusto.AssemblyInfo.cs
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\Augusto.csproj.CoreCompileInputs.cache
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\Augusto.dll
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\refint\Augusto.dll
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\Augusto.pdb
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\Augusto.genruntimeconfig.cache
+C:\Users\alunolab\source\repos\Augusto\Augusto\obj\Debug\net10.0-windows\ref\Augusto.dll
